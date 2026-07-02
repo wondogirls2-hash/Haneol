@@ -343,12 +343,14 @@ function Home() {
               <p className="font-label-sm text-label-sm uppercase tracking-[0.15em] text-tea-leaf">
                 Saju Analysis
               </p>
-              <h2 className="mt-2 font-headline-lg text-headline-lg text-on-surface">
-                사주 분석 &amp; 오행 큐레이션
+              <h2 className="mt-2 whitespace-nowrap font-headline-lg text-headline-lg text-on-surface">
+                사주 분석 &amp;
+                <br className="sm:hidden" /> 오행 큐레이션
               </h2>
-              <p className="mx-auto mt-3 max-w-xl font-body-md text-body-md text-on-surface-variant">
-                생년월일을 입력하면 연주·일주를 계산해 부족한 오행을 찾아드립니다. 결과에 맞는
-                한얼의 오브제도 함께 추천해 드려요.
+              <p className="mx-auto mt-3 max-w-xl whitespace-nowrap font-body-md text-body-md text-on-surface-variant">
+                생년월일을 입력하면 부족한 오행을 찾아드립니다.
+                <br />
+                결과에 맞는 한얼의 제품도 함께 추천해드립니다.
               </p>
             </div>
 
@@ -424,8 +426,8 @@ function Home() {
                   {sajuLoading ? '분석 중...' : '사주 분석하기'}
                 </button>
 
-                <p className="font-label-sm text-label-sm text-on-surface-variant">
-                  * 연주·일주 60갑자만 활용한 간단화된 참고용 분석입니다.
+                <p className="whitespace-nowrap font-label-sm text-label-sm text-on-surface-variant">
+                  * 간단화된 참고용 분석입니다.
                 </p>
               </form>
 
