@@ -1,0 +1,7 @@
+{
+  "liveServer.settings.port": 5501,
+  "liveServer.settings.root": "client/dist",
+  "liveServer.settings.file": "index.html",
+  "liveServer.settings.SupportSpa": true,
+  "liveServer.settings.donotVerifyTags": true
+}

@@ -1,0 +1,9 @@
+{
+  "watch": ["index.js", "routes", "controllers", "models", "config", "middleware", "utils", ".env"],
+  "ext": "js,json,env",
+  "ignore": ["node_modules"],
+  "exec": "node index.js",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
