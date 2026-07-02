@@ -202,7 +202,7 @@ function Home() {
                 {slide.tag}
               </span>
               <p className="mt-4 font-body-lg text-body-lg text-cheong-giwa/90">{slide.subtitle}</p>
-              <h1 className="mt-2 max-w-2xl font-headline-xl-mobile text-headline-xl-mobile text-cheong-giwa md:whitespace-nowrap md:font-headline-xl md:text-headline-xl">
+              <h1 className="mt-2 max-w-2xl whitespace-nowrap font-headline-xl-mobile text-headline-xl-mobile text-cheong-giwa md:font-headline-xl md:text-headline-xl">
                 {slide.title}
               </h1>
             </div>
@@ -239,7 +239,7 @@ function Home() {
             </div>
           </div>
 
-          <div className="mx-auto max-w-container-max px-margin-mobile py-section-gap md:px-margin-desktop">
+          <div className="mx-auto hidden max-w-container-max px-margin-mobile py-section-gap sm:block md:px-margin-desktop">
             <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
               {PHILOSOPHY_ITEMS.map((item) => (
                 <div key={item.title} className="flex flex-col items-start gap-3">
@@ -292,9 +292,9 @@ function Home() {
                   <Link
                     key={product._id}
                     to={`/product/${product._id}`}
-                    className="group flex flex-col overflow-hidden rounded-lg bg-surface-container-lowest transition-shadow hover:shadow-lg"
+                    className="group flex flex-row overflow-hidden rounded-lg bg-surface-container-lowest transition-shadow hover:shadow-lg sm:flex-col"
                   >
-                    <div className="aspect-square overflow-hidden bg-surface-container-high">
+                    <div className="aspect-square w-28 shrink-0 overflow-hidden bg-surface-container-high sm:w-full">
                       <img
                         src={getProductImageUrl(product.image)}
                         alt={product.name}
@@ -302,7 +302,7 @@ function Home() {
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                     </div>
-                    <div className="flex flex-1 flex-col gap-2 p-4">
+                    <div className="flex flex-1 flex-col gap-2 p-3 sm:p-4">
                       <div className="flex flex-wrap gap-2">
                         <span className="inline-block rounded-full bg-tea-leaf/10 px-3 py-1 font-label-sm text-label-sm text-tea-leaf">
                           {product.category}

@@ -101,8 +101,8 @@
   --text-headline-lg--line-height: 48px;
   --text-headline-lg--font-weight: 500;
 
-  --text-headline-xl-mobile: 32px;
-  --text-headline-xl-mobile--line-height: 44px;
+  --text-headline-xl-mobile: 24px;
+  --text-headline-xl-mobile--line-height: 32px;
   --text-headline-xl-mobile--letter-spacing: -0.01em;
   --text-headline-xl-mobile--font-weight: 600;
 
@@ -145,6 +145,18 @@ textarea {
 img {
   display: block;
   max-width: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .material-symbols-outlined {
