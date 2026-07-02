@@ -194,8 +194,8 @@ function Home() {
         <section id="brand">
           <div className="relative h-[560px] overflow-hidden md:h-[640px]">
             <img src={slide.image} alt={slide.title} className="h-full w-full object-cover" />
-            <div className="absolute inset-0 bg-hanji-white/55" />
-            <div className="absolute inset-0 bg-gradient-to-t from-hanji-white/95 via-hanji-white/80 to-hanji-white/45" />
+            <div className="absolute inset-0 bg-gradient-to-r from-white/75 via-white/30 to-white/10" />
+            <div className="absolute inset-0 bg-gradient-to-t from-white/55 via-white/15 to-transparent" />
 
             <div className="absolute inset-0 flex flex-col items-start justify-center px-margin-mobile md:px-margin-desktop">
               <span className="rounded-full bg-cheong-giwa/10 px-4 py-1 font-label-sm text-label-sm uppercase tracking-[0.15em] text-cheong-giwa">
